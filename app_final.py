@@ -5,9 +5,7 @@ import re  # Expresiones regulares para buscar patrones numéricos estrictos
 from datetime import datetime
 import gradio as gr
 from groq import Groq
-from dotenv import load_dotenv
 
-load_dotenv()
 cliente = Groq()
 
 # Variables de Estado Globales
